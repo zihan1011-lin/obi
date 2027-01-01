@@ -1,0 +1,12 @@
+Parts made by others. Full licence texts are in this folder.
+
+yt-dlp            Unlicense                       https://github.com/yt-dlp/yt-dlp
+yt-dlp-ejs        Unlicense, MIT, ISC             https://github.com/yt-dlp/ejs
+LAME, lameenc     LGPL                            https://github.com/chrisstaite/lameenc , https://lame.sourceforge.io
+NumPy             BSD-3-Clause                    https://github.com/numpy/numpy
+Python            PSF License                     https://www.python.org
+Keysh model       CC BY-NC-SA 4.0, by dmckean44   https://github.com/dmckean44/keysh   (numbers unchanged, stored in another file format; non-commercial use only)
+Geist             OFL 1.1, instanced and renamed  https://github.com/vercel/geist-font
+Noto Sans SC      OFL 1.1, (c) 2014-2021 Adobe, subset and renamed   https://github.com/notofonts/noto-cjk
+
+Because of the Keysh model, this program as a whole is for non-commercial use only.
