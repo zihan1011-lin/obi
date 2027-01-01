@@ -4,7 +4,7 @@
 
 <h1>obi</h1>
 
-**Copy a beat's link. Get an MP3 with its tempo, key and detune in the name.**
+**Copy a beat's link or drop an audio file. Get its tempo, key and detune.**
 
 English · [中文](README.zh.md)
 
@@ -16,7 +16,7 @@ English · [中文](README.zh.md)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/film-dark.webp"><img src="docs/film-light.webp" alt="The disc opens, a link goes in, the beat downloads, its tempo, key and detune appear, and the disc closes again"></picture>
 
-After you download a beat, you still have to look up its tempo and key on another site and rename the file. obi does it in one step: copy the link, and it downloads the MP3, measures tempo, key and detune, and writes them into the file name. The rest of the time it is a small disc in the corner of your screen.
+After you download a beat, you still have to look up its tempo and key on another site and rename the file. obi does it in one step: copy the link, and it downloads the MP3, measures tempo, key and detune, and writes them into the file name. If you already have the file, drag it onto the disc to measure it. The rest of the time it is a small disc in the corner of your screen.
 
 **Contents:** [How it works](#how-it-works) · [Your own files](#your-own-files) · [File names](#file-names) · [Works with](#works-with) · [The measurements](#the-measurements) · [Install](#install) · [Privacy](#privacy) · [Questions](#questions) · [About this beta](#about-this-beta)
 
@@ -35,6 +35,8 @@ If a full white ring stays on the disc, click it. Either the link didn't look li
 ## Your own files
 
 Drag an audio file onto the disc to measure its tempo, key and detune. You can drop several at once, or a folder.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/file-dark.webp"><img src="docs/file-light.webp" alt="The tempo, key and detune of a dropped file, with a button to add them to its name"></picture>
 
 obi doesn't change the file by itself. If you want the results in its name, click **add to file name**. **undo** brings the old name back.
 

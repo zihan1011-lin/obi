@@ -4,7 +4,7 @@
 
 <h1>obi</h1>
 
-**复制伴奏链接，得到写好速度、调和 Detune 的 MP3。**
+**复制伴奏链接或拖入音频文件，得到速度、调和 Detune。**
 
 [English](README.md) · 中文
 
@@ -16,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/film-zh-dark.webp"><img src="docs/film-zh-light.webp" alt="展开圆盘，粘贴链接，下载并显示速度、调和 Detune，再收回角落"></picture>
 
-下载伴奏以后，还要另外找网站测速度和调，再手动改文件名。obi 把这些合成一步：复制链接，它会下载 MP3、测出速度、调和 Detune，写进文件名。平时它只是屏幕角落的一个小圆盘。
+下载伴奏以后，还要另外找网站测速度和调，再手动改文件名。obi 把这些合成一步：复制链接，它会下载 MP3、测出速度、调和 Detune，写进文件名。已经有文件时，拖到圆盘上就能测量。平时它只是屏幕角落的一个小圆盘。
 
 **目录：** [使用步骤](#使用步骤) · [测量自己的文件](#测量自己的文件) · [文件名](#文件名) · [支持的平台](#支持的平台) · [测量结果](#测量结果) · [安装](#安装) · [隐私](#隐私) · [常见问题](#常见问题) · [关于内测](#关于内测)
 
@@ -35,6 +35,8 @@
 ## 测量自己的文件
 
 把音频文件拖到圆盘上，就能测出速度、调和 Detune。可以一次拖入多个文件，也可以拖入文件夹。
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/file-zh-dark.webp"><img src="docs/file-zh-light.webp" alt="拖入文件后显示速度、调和 Detune，可以写入文件名"></picture>
 
 obi 不会自动改动文件。需要把结果写进文件名时，点击“写入文件名”；点击“撤销”可以恢复原来的名字。
 
