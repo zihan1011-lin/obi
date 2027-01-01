@@ -18,7 +18,7 @@ English · [中文](README.zh.md)
 
 After you download a beat, you still have to look up its tempo and key on another site and rename the file. obi does it in one step: copy the link, and it downloads the MP3, measures tempo, key and detune, and writes them into the file name. The rest of the time it is a small disc in the corner of your screen.
 
-**Contents:** [How it works](#how-it-works) · [File names](#file-names) · [Works with](#works-with) · [The measurements](#the-measurements) · [Install](#install) · [Privacy](#privacy) · [Questions](#questions) · [About this beta](#about-this-beta)
+**Contents:** [How it works](#how-it-works) · [Your own files](#your-own-files) · [File names](#file-names) · [Works with](#works-with) · [The measurements](#the-measurements) · [Install](#install) · [Privacy](#privacy) · [Questions](#questions) · [About this beta](#about-this-beta)
 
 ## How it works
 
@@ -31,6 +31,14 @@ After you download a beat, you still have to look up its tempo and key on anothe
 Click the disc to open it. You can also paste a link there. Drag the disc to move it to another corner.
 
 If a full white ring stays on the disc, click it. Either the link didn't look like a beat and obi wants you to confirm, or the download failed.
+
+## Your own files
+
+Drag an audio file onto the disc to measure its tempo, key and detune. You can drop several at once, or a folder.
+
+obi doesn't change the file by itself. If you want the results in its name, click **add to file name**. **undo** brings the old name back.
+
+It reads MP3, WAV, FLAC, M4A, AAC, WMA and MP4.
 
 ## File names
 
@@ -90,7 +98,7 @@ obi starts with your computer. You can turn that off in settings, and switch to 
 
 ## Privacy
 
-- Beats are downloaded and measured on your computer. Nothing passes through another server.
+- Beats and your own files are measured on your computer. Nothing passes through another server.
 - No account, and no usage data.
 - While downloading on copy is turned on, obi looks at the clipboard for links to beats. Nothing else in it is saved or sent. You can turn this off in settings.
 - obi goes online only to read a link and download it. If a platform changes and downloads stop working, it updates its download component from [PyPI](https://pypi.org/project/yt-dlp/).
@@ -107,7 +115,7 @@ If the title doesn't look like a beat, or it is longer than 15 minutes, obi asks
 When a whole beat is a little sharp or flat, your vocals and your pitch correction have to follow it, or they will clash.
 
 **How do I quit?**
-Click the disc, then the × in the lower right of the strip.
+Click the disc, then the × in the lower right of the strip. If you turned on **Minimise when closed** in settings, the × only minimises obi and it keeps working. To quit then, right-click obi in the taskbar and close the window.
 
 **How do I uninstall it?**
 Like any other program. Your beats stay.
