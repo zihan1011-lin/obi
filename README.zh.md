@@ -10,11 +10,11 @@
 
 <a href="https://github.com/zihan1011-lin/obi/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/get-zh-dark.png"><img src="docs/get-zh-light.png" height="44" alt="下载 obi"></picture></a>
 
-<sub>Windows 10 和 11 · 内测免费 · 中文界面</sub>
+<sub>Windows 10 和 11 · 内测免费 · 中文和英文界面</sub>
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/film-dark.webp"><img src="docs/film-light.webp" alt="展开圆盘，粘贴链接，下载并显示速度、调和 Detune，再收回角落"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/film-zh-dark.webp"><img src="docs/film-zh-light.webp" alt="展开圆盘，粘贴链接，下载并显示速度、调和 Detune，再收回角落"></picture>
 
 下载伴奏以后，还要另外找网站测速度和调，再手动改文件名。obi 把这些合成一步：复制链接，它会下载 MP3、测出速度、调和 Detune，写进文件名。平时它只是屏幕角落的一个小圆盘。
 
@@ -26,7 +26,7 @@
 2. **复制伴奏链接。** obi 会自动开始下载，圆盘边缘显示进度。
 3. **打开文件夹。** 文件名里已经写好测量结果，可以直接拖进编曲软件。
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/first-dark.webp"><img src="docs/first-light.webp" alt="第一次打开时选择保存位置"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/first-zh-dark.webp"><img src="docs/first-zh-light.webp" alt="第一次打开时选择保存位置"></picture>
 
 点击圆盘可以展开，也可以把链接粘贴进去。拖动圆盘，可以换到屏幕的其他角落。
 
@@ -36,8 +36,8 @@
 
 ```text
 beats/
-├── [FREE] Night Bus Type Beat - Last Stop [142 BPM, F#m, detune -12c].mp3
-└── free guitar type beat [~97.5 BPM, Am or C, detune 0c].mp3
+├── [FREE] xaviersobased Type Beat - Last Stop [142 BPM, F#m, detune -12c].mp3
+└── free plugg type beat [~97.5 BPM, Am or C, detune 0c].mp3
 ```
 
 | 写法 | 含义 |
@@ -69,7 +69,7 @@ MP3 为 320 kbps。下载的音频在平台上已经压缩过，转换不会提�
 
 作者在标题或简介里写了速度和调时，obi 会拿来对照。两者不一致，会在圆盘旁边提示。
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/check-dark.webp"><img src="docs/check-light.webp" alt="测量结果和页面标注不一致时的提示"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/check-zh-dark.webp"><img src="docs/check-zh-light.webp" alt="测量结果和页面标注不一致时的提示"></picture>
 
 测量可能出错，最常见的是：
 
@@ -81,10 +81,12 @@ MP3 为 320 kbps。下载的音频在平台上已经压缩过，转换不会提�
 ## 安装
 
 1. [下载](https://github.com/zihan1011-lin/obi/releases/latest) `obi-setup.exe`，约 28 MB，安装后约 60 MB。
-2. 打开安装程序，点击“安装”。不需要管理员权限。
+2. 打开安装程序，点击右下角的“中文”，再点击“安装”。不需要管理员权限。
 3. 如果 Windows 弹出提示，点击“更多信息”，再点击“仍要运行”。出现提示是因为 obi 还没有签名。
 
 下载 YouTube 伴奏需要 Microsoft Edge，Windows 已经自带。
+
+obi 默认显示英文，可以在设置（settings）里切换成中文。
 
 obi 会随电脑启动，可以在设置里关闭。更新时下载新的安装程序，再运行一次，设置会保留。
 
@@ -122,6 +124,6 @@ obi 会随电脑启动，可以在设置里关闭。更新时下载新的安装�
 
 <br>
 
-<sub>图片里的伴奏是虚构的。obi 与上面提到的平台没有关联，各平台名称是其所有者的商标。下载使用 [yt-dlp](https://github.com/yt-dlp/yt-dlp)，调的识别使用 [Keysh](https://github.com/dmckean44/keysh) 模型（CC BY-NC-SA 4.0），MP3 使用 [LAME](https://lame.sourceforge.io) 编码（LGPL）。字体为 Geist 和 Noto Sans SC，采用 SIL Open Font License。完整列表见 [licenses](licenses)。</sub>
+<sub>图片里的伴奏是虚构的。obi 与图片里提到的音乐人和上面的平台没有关联，各平台名称是其所有者的商标。下载使用 [yt-dlp](https://github.com/yt-dlp/yt-dlp)，调的识别使用 [Keysh](https://github.com/dmckean44/keysh) 模型（CC BY-NC-SA 4.0），MP3 使用 [LAME](https://lame.sourceforge.io) 编码（LGPL）。字体为 Geist 和 Noto Sans SC，采用 SIL Open Font License。完整列表见 [licenses](licenses)。</sub>
 
 <sub>© 2026 obi，保留所有权利，以上各部分按各自的许可使用。obi 仅供非商业使用，不是开源软件，请勿修改、转卖或上传到其他地方。</sub>

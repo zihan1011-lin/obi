@@ -10,7 +10,7 @@ English · [中文](README.zh.md)
 
 <a href="https://github.com/zihan1011-lin/obi/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/get-en-dark.png"><img src="docs/get-en-light.png" height="44" alt="Download obi"></picture></a>
 
-<sub>Windows 10 and 11 · Free beta · Interface in Chinese</sub>
+<sub>Windows 10 and 11 · Free beta · English and Chinese</sub>
 
 </div>
 
@@ -22,7 +22,7 @@ After you download a beat, you still have to look up its tempo and key on anothe
 
 ## How it works
 
-1. **Choose where beats are saved.** obi asks the first time you open it. You can change it later in settings (设置).
+1. **Choose where beats are saved.** obi asks the first time you open it. You can change it later in settings.
 2. **Copy a beat's link.** The download starts by itself, and the edge of the disc shows how far it is.
 3. **Open the folder.** The results are already in the file name, ready to drag into your music software.
 
@@ -36,8 +36,8 @@ If a full white ring stays on the disc, click it. Either the link didn't look li
 
 ```text
 beats/
-├── [FREE] Night Bus Type Beat - Last Stop [142 BPM, F#m, detune -12c].mp3
-└── free guitar type beat [~97.5 BPM, Am or C, detune 0c].mp3
+├── [FREE] xaviersobased Type Beat - Last Stop [142 BPM, F#m, detune -12c].mp3
+└── free plugg type beat [~97.5 BPM, Am or C, detune 0c].mp3
 ```
 
 | In the name | Meaning |
@@ -81,12 +81,12 @@ Listen and check before you record.
 ## Install
 
 1. [Download](https://github.com/zihan1011-lin/obi/releases/latest) `obi-setup.exe`. It is about 28 MB, and about 60 MB once installed.
-2. Open it and click **安装** (install). You don't need to be an administrator.
+2. Open it and click **install**. You don't need to be an administrator.
 3. If Windows shows a warning, choose **More info**, then **Run anyway**. The warning appears because obi isn't signed yet.
 
 Downloading from YouTube needs Microsoft Edge, which comes with Windows.
 
-obi starts with your computer. You can turn that off in settings. To update, run the new installer. Your settings stay.
+obi starts with your computer. You can turn that off in settings, and switch to Chinese there. To update, run the new installer. Your settings stay.
 
 ## Privacy
 
@@ -122,6 +122,6 @@ Found a mistake, or something missing? [Report a problem](https://github.com/zih
 
 <br>
 
-<sub>The beats in the pictures are made up. obi isn't connected with the platforms above, and their names are trademarks of their owners. Downloads use [yt-dlp](https://github.com/yt-dlp/yt-dlp), keys are recognised with the [Keysh](https://github.com/dmckean44/keysh) model (CC BY-NC-SA 4.0), and MP3s are made with [LAME](https://lame.sourceforge.io) (LGPL). The fonts are Geist and Noto Sans SC, under the SIL Open Font License. The full list is in [licenses](licenses).</sub>
+<sub>The beats in the pictures are made up. obi isn't connected with the artists named in them or with the platforms above, and their names are trademarks of their owners. Downloads use [yt-dlp](https://github.com/yt-dlp/yt-dlp), keys are recognised with the [Keysh](https://github.com/dmckean44/keysh) model (CC BY-NC-SA 4.0), and MP3s are made with [LAME](https://lame.sourceforge.io) (LGPL). The fonts are Geist and Noto Sans SC, under the SIL Open Font License. The full list is in [licenses](licenses).</sub>
 
 <sub>© 2026 obi. All rights reserved; the parts named above are under their own licences. obi is for non-commercial use and isn't open source. Please don't modify, resell or re-upload it.</sub>
